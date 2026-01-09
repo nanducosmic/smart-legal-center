@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Print optimizations */
+/* Print optimizations */
+@media print {
+  body {
+    background-color: white !important;
+  }
+  
+  .shadow-sm, .shadow-md, .shadow-xl {
+    box-shadow: none !important;
+  }
+
+  /* Force colors to appear in PDF */
+  .bg-blue-50, .bg-orange-50 {
+    print-color-adjust: exact;         /* The Standard version */
+    -webkit-print-color-adjust: exact; /* The Webkit version (Chrome/Safari) */
+  }
+
+  main {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+}
